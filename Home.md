@@ -1,6 +1,6 @@
 Welcome to the ICCJ documentation home!!!
 
-We assume that you are a developer and stumbled upon this page to kickstart your contribution to ICCR.
+We assume that you are a developer and stumbled upon this page to kickstart your contribution to ICCJ.
 
 We welcome you and hope you have a great time working through features, issues and pull requests. Make yourself comfortable here by reading Contributing.md and going through the Issues.
 
