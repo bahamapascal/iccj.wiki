@@ -13,4 +13,4 @@ Paste this link into the ICCJ and click “save”
 #
 #
 
-Continue to next page: [Adding A New ICCR Connection](https://github.com/bahamapascal/iccj/wiki/Adding-A-New-ICCR-Connection)
+**Continue to next page:** [Adding A New ICCR Connection](https://github.com/bahamapascal/iccj/wiki/Adding-A-New-ICCR-Connection)
