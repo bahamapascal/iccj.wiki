@@ -152,4 +152,4 @@ _Note: If the “Solid Milestone” number is equal to the to the “Milestone�
 #
 #
 
-Continue to next page: [ICCJ Settings](https://github.com/bahamapascal/iccj/wiki/ICCJ-Settings)
+**Continue to next page:** [ICCJ Settings](https://github.com/bahamapascal/iccj/wiki/ICCJ-Settings)
