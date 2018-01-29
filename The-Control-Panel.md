@@ -148,3 +148,8 @@ The Latest milestone in the Database
 ### Solid Milestones:
 The Latest solid Milestone in the Database
 _Note: If the “Solid Milestone” number is equal to the to the “Milestone” number your node is synced_
+
+#
+#
+
+Continue to next page: [ICCJ Settings](https://github.com/bahamapascal/iccj/wiki/ICCJ-Settings)
