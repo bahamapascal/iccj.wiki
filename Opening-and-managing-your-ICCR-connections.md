@@ -1,6 +1,8 @@
 # Opening and managing your ICCR connections
+
 Go to “Servers” > “Mange…” to open the connection manager.
 Here you can open, close, edit, add, and remove connections.
+
 ![](http://148.251.233.147/wiki-images/OpenServerDialog.JPG)
 
 
