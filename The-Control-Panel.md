@@ -98,6 +98,8 @@ Save any changes and apply them to the ICCR server
 
 # 
 
+#
+
 ### “Install IOTA” button:
 Install or Update the IOTA Client.
 Will use the IOTA Download link specified in the “ICCJ Settings” and install or update the IOTA Client.
@@ -138,7 +140,7 @@ Shows the ICCJ Event log
 
 ![](http://148.251.233.147/wiki-images/offline-icon.png) = Connected to ICCR, but IOTA client is not running
 
-http://148.251.233.147/wiki-images/onLineIconImage.png = Connected to ICCR and IOTA client is running
+![](http://148.251.233.147/wiki-images/onLineIconImage.png) = Connected to ICCR and IOTA client is running
 
 ### Milestones:
 The Latest milestone in the Database
