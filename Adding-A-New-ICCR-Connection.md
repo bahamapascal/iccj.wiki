@@ -27,4 +27,4 @@ The manage connections window should open automatically.
 #
 #
 
-**Continiue to next page:** [Opening and managing your ICCR connections](https://github.com/bahamapascal/iccj/wiki/Opening-and-managing-your-ICCR-connections)
+**Continue to next page:** [Opening and managing your ICCR connections](https://github.com/bahamapascal/iccj/wiki/Opening-and-managing-your-ICCR-connections)
