@@ -24,4 +24,7 @@ Example: ‘Server1’
 Once done, click “Save”.
 The manage connections window should open automatically.
 
-Continiue to next page: [Opening and managing your ICCR connections](https://github.com/bahamapascal/iccj/wiki/Opening-and-managing-your-ICCR-connections)
+#
+#
+
+**Continiue to next page:** [Opening and managing your ICCR connections](https://github.com/bahamapascal/iccj/wiki/Opening-and-managing-your-ICCR-connections)
