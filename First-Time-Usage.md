@@ -10,4 +10,7 @@ Choose the latest release
 Then right click on iri-<VERSION>.jar and select “Copy Link Address”
 Paste this link into the ICCJ and click “save”
 
+#
+#
+
 Continue to next page: [Adding A New ICCR Connection](https://github.com/bahamapascal/iccj/wiki/Adding-A-New-ICCR-Connection)
