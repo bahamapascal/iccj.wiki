@@ -15,3 +15,8 @@ To close connections, select the desired servers and click “Close Selected”.
 If you need to change a servers IP, Port, Password or name, use the “Edit” button.
 
 For removing Servers, select them and click “Remove Selected”.
+
+#
+#
+
+**Continue to next page:** [The Control Panel](https://github.com/bahamapascal/iccj/wiki/The-Control-Panel)
